@@ -1,7 +1,7 @@
 Flat Sessions puts sessions from connected Paseo hosts in one sidebar. Sessions
 waiting for a permission or an answer appear first. Within each group the local
 host comes first when identified, followed by the other hosts in name order.
-Sessions on each host are sorted by project and title. Project labels omit anleading `mavergreen-` prefix.
+Sessions on each host are sorted by project and title. Project labels omit a leading `mavergreen-` prefix.
 
 Choose **Flat Sessions** in the sidebar settings or use **Toggle Flat Sessions
 sidebar** in the Command Center. Background agents and subagents sharing their
