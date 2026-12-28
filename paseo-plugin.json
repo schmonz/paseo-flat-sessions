@@ -1,0 +1,9 @@
+{
+  "id": "flat-sessions",
+  "name": "Flat Sessions",
+  "description": "Flat list of agent sessions with the ones waiting for your answer first, then in a fixed order.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.21.5"
+  }
+}
